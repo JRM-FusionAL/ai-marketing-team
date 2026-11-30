@@ -2,5 +2,5 @@ anthropic>=2.3.0
 rich>=15.0.0
 pydantic>=2.14.2
 python-dotenv>=1.2.4
-httpx>=0.28.1
+httpx>=0.29.0
 typer>=0.27.3
